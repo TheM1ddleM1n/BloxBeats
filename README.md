@@ -44,8 +44,8 @@ https://www.youtube.com/shorts/VIDEO_ID
 
 | Key | Contents |
 |---|---|
-| `uv2ytlmp-queue` | Serialized queue array |
-| `uv2ytlmp-oembed-cache` | oEmbed title/author cache (capped at 200 entries) |
+| `bloxbeats-queue` | Serialized queue array |
+| `bloxbeats-oembed-cache` | oEmbed title/author cache (capped at 200 entries) |
 
 ## Compatibility
 
