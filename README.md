@@ -1,6 +1,6 @@
 # BloxVibes
 
-A lightweight userscript that embeds a YouTube music player directly into [miniblox.io](https://miniblox.io/). No tabs, no switching — just paste a link and play.
+A lightweight userscript that embeds a YouTube music player directly into [miniblox.io](https://miniblox.io/). No tabs, no switching, just paste a link and play!
 
 ## Features
 
@@ -14,7 +14,7 @@ A lightweight userscript that embeds a YouTube music player directly into [minib
 
 ## Installation
 
-1. Install a userscript manager: [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/)
+1. Install this userscript manager: [Tampermonkey](https://www.tampermonkey.net/)
 2. Create a new script and paste the contents of `BloxVibes.js`
 3. Save and navigate to `https://miniblox.io/`
 
@@ -49,7 +49,7 @@ https://www.youtube.com/shorts/VIDEO_ID
 
 ## Compatibility
 
-Tested on Chrome and Firefox with Tampermonkey. Requires access to `youtube.com` for the IFrame API and oEmbed endpoint — no ad blocker rules should block those domains.
+Tested on Chrome and Firefox with Tampermonkey. Requires access to `youtube.com` for the IFrame API and oEmbed endpoint, no ad blocker rules should block those domains.
 
 ## License
 
