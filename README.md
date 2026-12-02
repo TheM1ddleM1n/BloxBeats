@@ -67,25 +67,6 @@ Tested on Chrome and Firefox with Tampermonkey. Requires access to `youtube.com`
 | Track title shows video ID instead of title | oEmbed request failed or was rate-limited | Reload the page; the title will retry on next load |
 | Invalid link error | URL does not match a supported YouTube format | Use one of the supported URL formats listed above |
 
-## Changelog
-
-### 3.6
-- Current release
-
-### 3.0
-- Added persistent queue with favorite and remove controls
-- Added oEmbed metadata caching
-
-### 2.0
-- Added draggable overlay
-- Added click-to-seek progress bar
-- Added per-track accent color
-
-### 1.0
-- Initial release
-- YouTube playback via IFrame API
-- Support for standard, short, embed, and Shorts URL formats
-
 ## License
 
 MIT
