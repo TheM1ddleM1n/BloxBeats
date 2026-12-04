@@ -1,4 +1,4 @@
-# BloxVibes
+# BloxBeats
 
 A lightweight userscript that embeds a YouTube music player directly into [miniblox.io](https://miniblox.io/). No tabs, no switching, just paste a link and play!
 
