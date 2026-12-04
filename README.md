@@ -15,7 +15,7 @@ A lightweight userscript that embeds a YouTube music player directly into [minib
 ## Installation
 
 1. Install this userscript manager: [Tampermonkey](https://www.tampermonkey.net/)
-2. Create a new script and paste the contents of `BloxVibes.js`
+2. Create a new script and paste the contents of `BloxBeats.js`
 3. Save and navigate to `https://miniblox.io/`
 
 ## Usage
