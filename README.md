@@ -70,3 +70,5 @@ Tested on Chrome and Firefox with Tampermonkey. Requires access to `youtube.com`
 ## License
 
 MIT
+
+## WIP: Multiplayer server coming soon...
